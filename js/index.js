@@ -18,14 +18,14 @@ function toggleDropdown() {
 }
 
 function closeDropdown() {
-  dropdownMenu.classList.remove('opacity-100', 'translate-y-[4px]')
-  dropdownMenu.classList.add('opacity-0', 'translate-y-[-10px]')
+  dropdownMenu.classList.remove('opacity-100', 'translate-y-[4px]', 'pointer-events-auto')
+  dropdownMenu.classList.add('opacity-0', 'translate-y-[-10px]', 'pointer-events-none')
   dropdownToggle.setAttribute('aria-expanded', 'false')
 }
 
 function openDropdown() {
-  dropdownMenu.classList.remove('opacity-0', 'translate-y-[-10px]')
-  dropdownMenu.classList.add('opacity-100', 'translate-y-[4px]')
+  dropdownMenu.classList.remove('opacity-0', 'translate-y-[-10px]', 'pointer-events-none')
+  dropdownMenu.classList.add('opacity-100', 'translate-y-[4px]', 'pointer-events-auto')
   dropdownToggle.setAttribute('aria-expanded', 'true')
 }
 
