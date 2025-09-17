@@ -33,6 +33,14 @@ dropdownItems.forEach(item => {
   item.addEventListener('click', () => {
     selectItem(item)
   })
+  
+  // Select item with keyboard
+  item.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault()
+      selectItem(item)
+    }
+  })
 })
 
 function selectItem(item) {
